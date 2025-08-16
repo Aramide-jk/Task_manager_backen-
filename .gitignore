@@ -1,0 +1,5 @@
+node_modules/
+configure/
+playground/
+dist
+.env
